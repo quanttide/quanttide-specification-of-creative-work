@@ -12,4 +12,5 @@
 
 ### 新增
 
+- `definitions/index.md`：本体定性概念——租户、类别、创意、创意简报、导演阐述，以及一条创意的构成
 - 仓库初始化：README、CHANGELOG 与许可
